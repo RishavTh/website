@@ -13,7 +13,7 @@ function animateTabIcon() {
     if (icon.href !== still) show(still, "image/png");
     if (document.hidden || reduced.matches) return;
     winkTimer = setInterval(() => {
-      show("/images/rishav-wink.gif", "image/gif");
+      show("/images/rishav-face-wink.gif", "image/gif");
       restoreTimer = setTimeout(() => show(still, "image/png"), 350);
     }, 5000);
   }
